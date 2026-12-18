@@ -1,0 +1,30 @@
+{
+  "template": "/home/arneso/tmp/../git/ssb-pypitemplate",
+  "commit": "7e2da6ab48229961a5c93733550be80bb77014f9",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "ssb-pypitemplate-zensical",
+      "package_name": "ssb_pypitemplate_zensical",
+      "friendly_name": "SSB Pypitemplate Zensical",
+      "copyright_owner": "Statistics Norway",
+      "copyright_year": "2026",
+      "author": "Arne Sørli",
+      "email": "arne.sorli@ssb.no",
+      "github_organization": "arneso-ssb",
+      "version": "0.0.0",
+      "license": "MIT",
+      "development_status": "Development Status :: 4 - Beta",
+      "code_quality_level": "Medium",
+      "dependency_manager_tool": "poetry",
+      "department_number": "",
+      "_jinja2_env_vars": {
+        "lstrip_blocks": true,
+        "trim_blocks": true
+      },
+      "_template": "/home/arneso/tmp/../git/ssb-pypitemplate",
+      "_commit": "7e2da6ab48229961a5c93733550be80bb77014f9"
+    }
+  },
+  "directory": null
+}
